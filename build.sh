@@ -6,7 +6,7 @@
 COMPILERS_DIR=$(pwd)/toolchains
 COMPILER="https://github.com/LineageOS/android_prebuilts_gcc_linux-x86_aarch64_aarch64-linux-android-4.9"
 COMPILER32="https://github.com/LineageOS/android_prebuilts_gcc_linux-x86_arm_arm-linux-androideabi-4.9"
-DEFCONFIG="lavender_defconfig"
+DEFCONFIG="custom_defconfig"
 KERNEL_DIR=$(pwd)
 PATH="${COMPILERS_DIR}/gcc/bin:${COMPILERS_DIR}/gcc32/bin:${PATH}"
 
